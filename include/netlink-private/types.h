@@ -44,6 +44,9 @@ struct nl_sock;
 struct nl_object;
 struct nl_hash_table;
 struct nl_vf_vlans;
+#ifndef in_addr_t
+typedef uint32_t in_addr_t;
+#endif
 
 struct nl_cb
 {
